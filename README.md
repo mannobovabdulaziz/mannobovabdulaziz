@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdulazizmannobjonov818-collab&label=Profil%20ko'rishlar&color=7aa2f7&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mannobovabdulaziz&label=Profil%20ko'rishlar&color=7aa2f7&style=flat" alt="profile views" />
 </p>
 
 ---
 
 ### 🙋‍♂️ About Me
 
-- 🔭 Hozir **[UstaTop](https://github.com/abdulazizmannobjonov818-collab/ustatop)** ustida ishlayapman: ish, usta va xizmatlar platformasi
+- 🔭 Hozir **[UstaTop](https://github.com/mannobovabdulaziz/ustatop)** ustida ishlayapman: ish, usta va xizmatlar platformasi
 - 🌱 Backend, server sozlash va AI integratsiyalarini o'rganyapman
 - 👯 Qiziqarli open-source loyihalarda hamkorlikka tayyorman
 - ⚡ Fun fact: kod yozish men uchun dam olish 😄
@@ -42,12 +42,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abdulazizmannobjonov818-collab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulazizmannobjonov818-collab&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mannobovabdulaziz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannobovabdulaziz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abdulazizmannobjonov818-collab&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mannobovabdulaziz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -56,7 +56,7 @@
 
 | Loyiha | Tavsif |
 |---|---|
-| [**UstaTop**](https://github.com/abdulazizmannobjonov818-collab/ustatop) | Ish, usta va xizmatlar platformasi (Python, SQLite, JS, AI yordamchi) |
+| [**UstaTop**](https://github.com/mannobovabdulaziz/ustatop) | Ish, usta va xizmatlar platformasi (Python, SQLite, JS, AI yordamchi) |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer" />
