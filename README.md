@@ -50,18 +50,6 @@
   <img src="https://streak-stats.demolab.com?user=abdulazizmannobjonov818-collab&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abdulazizmannobjonov818-collab&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="trophies" />
-</p>
-
-### 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulazizmannobjonov818-collab&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
-</p>
-
 ---
 
 ### 📌 Loyihalar
